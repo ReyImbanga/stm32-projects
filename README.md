@@ -43,6 +43,7 @@ stm32-projects/
 |---|---|---|
 | GPIO | [`blink-button-debounce`](learning/01-gpio/blink-button-debounce) | Exercise |
 | GPIO | [`gpio-practice-debounce`](learning/01-gpio/gpio-practice-debounce) | Exercise (contains experiments) |
+| GPIO | [`led-current-bench`](learning/01-gpio/led-current-bench) | Exercise |
 | Timers | [`timer-interrupts-pwm`](learning/02-timers/timer-interrupts-pwm) | Exercise |
 | UART | [`uart-command`](learning/03-uart/uart-command) | Exercise |
 | Interrupts | [`exti-basics`](learning/04-interrupts/exti-basics) | In progress |

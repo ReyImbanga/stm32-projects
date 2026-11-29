@@ -19,3 +19,10 @@ Release/
 # OS files
 .DS_Store
 Thumbs.db
+
+# KiCad local files
+.history/
+*-backups/
+*.kicad_prl
+*.lck
+fp-info-cache
